@@ -38,6 +38,7 @@
 - [Magento](http://magento.com/) - Powers many shopping carts.
 - [Limesurvey](https://www.limesurvey.org/) - Wonderful survey tool/CMS.
 - [CraftCMS](https://github.com/craftcms/cms) - Flexible, user-friendly CMS for creating custom digital experiences on the web and beyond.
+- [UnfoldCMS](https://unfoldcms.com) - Self-hosted Laravel CMS with a React + shadcn/ui admin, REST API v1, and headless mode for Next.js, Astro, SvelteKit, and Nuxt. [GitHub](https://github.com/hpakdaman/unfoldcms)
 
 ## 🛠️ Libraries
 - [phpunit](https://github.com/sebastianbergmann/phpunit/) - Standard unit testing framework in the php world.
