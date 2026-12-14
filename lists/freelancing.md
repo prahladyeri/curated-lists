@@ -57,6 +57,8 @@
 - [Freelance toolkit - Ten resources for freelancers](https://www.sitepoint.com/freelance-toolkit/)
 - [85+ Tools and Resources for Freelance programmers and web workers](http://mashable.com/2009/03/03/freelance/)
 
+- [SmartBizCalc](https://smartbizcalc.com/) - 700+ free calculators for freelancers and self-employed: 1099 vs W-2 comparison, self-employment tax, break-even, payroll, pricing, and more. No sign-up required.
+
 ## Marketplaces
 
 - [Upwork](https://www.upwork.com): Upwork is like the "bread and butter" for freelance programmers, its history goes back all the way to the merging of two different platforms called **eLance** and **oDesk** who used to rule the freelance marketplace once upon a time. However, the fees are slightly higher higher at 20% though it gets lesser as your sales increase.
